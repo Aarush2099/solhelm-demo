@@ -1,0 +1,324 @@
+{
+  "protocol_version": "v1.1.4",
+  "note": "Exact GridEnv.run_power_flow_with_gic (no pandapower recycle bug) side-by-side correction for Test counterfactuals (|E| >= 3.5 V/km, DST0429 & DST0423). Original test_frozen_eval.json preserved unmodified.",
+  "generated_at_utc": "2026-12-23T13:44:19Z",
+  "combos": {
+    "k0.66_split1": {
+      "e_092_vkm": 9.6,
+      "min_v_min_pu": 0.938479,
+      "total_min_lt_0.92": 0,
+      "total_min_lt_0.90": 0,
+      "total_non_converged": 0,
+      "actual_v092_alerts_ge35_storms": {
+        "solhelm_mond95": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 0,
+          "duty_pct": 0.0
+        },
+        "naive_e_05x": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 4,
+          "duty_pct": 1.11
+        },
+        "naive_q50_05x": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 0,
+          "duty_pct": 0.0
+        }
+      },
+      "per_storm": {
+        "DST0429": {
+          "n_pts_ge35": 22,
+          "v_min_pu": 0.938479,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0,
+          "lt92_timestamps": []
+        },
+        "DST0423": {
+          "n_pts_ge35": 2,
+          "v_min_pu": 0.948689,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0,
+          "lt92_timestamps": []
+        }
+      }
+    },
+    "k0.66_split0": {
+      "e_092_vkm": 7.6,
+      "min_v_min_pu": 0.934417,
+      "total_min_lt_0.92": 0,
+      "total_min_lt_0.90": 0,
+      "total_non_converged": 0,
+      "actual_v092_alerts_ge35_storms": {
+        "solhelm_mond95": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 0,
+          "duty_pct": 0.0
+        },
+        "naive_e_05x": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 6,
+          "duty_pct": 1.67
+        },
+        "naive_q50_05x": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 0,
+          "duty_pct": 0.0
+        }
+      },
+      "per_storm": {
+        "DST0429": {
+          "n_pts_ge35": 22,
+          "v_min_pu": 0.934417,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0,
+          "lt92_timestamps": []
+        },
+        "DST0423": {
+          "n_pts_ge35": 2,
+          "v_min_pu": 0.945986,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0,
+          "lt92_timestamps": []
+        }
+      }
+    },
+    "k0.92_split1": {
+      "e_092_vkm": 6.9,
+      "min_v_min_pu": 0.933261,
+      "total_min_lt_0.92": 0,
+      "total_min_lt_0.90": 0,
+      "total_non_converged": 0,
+      "actual_v092_alerts_ge35_storms": {
+        "solhelm_mond95": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 0,
+          "duty_pct": 0.0
+        },
+        "naive_e_05x": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 9,
+          "duty_pct": 2.5
+        },
+        "naive_q50_05x": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 1,
+          "duty_pct": 0.28
+        }
+      },
+      "per_storm": {
+        "DST0429": {
+          "n_pts_ge35": 22,
+          "v_min_pu": 0.933261,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0,
+          "lt92_timestamps": []
+        },
+        "DST0423": {
+          "n_pts_ge35": 2,
+          "v_min_pu": 0.94751,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0,
+          "lt92_timestamps": []
+        }
+      }
+    },
+    "k0.92_split0": {
+      "e_092_vkm": 5.4,
+      "min_v_min_pu": 0.924904,
+      "total_min_lt_0.92": 0,
+      "total_min_lt_0.90": 0,
+      "total_non_converged": 0,
+      "actual_v092_alerts_ge35_storms": {
+        "solhelm_mond95": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 19,
+          "duty_pct": 6.06
+        },
+        "naive_e_05x": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 12,
+          "duty_pct": 3.39
+        },
+        "naive_q50_05x": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 11,
+          "duty_pct": 3.78
+        }
+      },
+      "per_storm": {
+        "DST0429": {
+          "n_pts_ge35": 22,
+          "v_min_pu": 0.924904,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0,
+          "lt92_timestamps": []
+        },
+        "DST0423": {
+          "n_pts_ge35": 2,
+          "v_min_pu": 0.943734,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0,
+          "lt92_timestamps": []
+        }
+      }
+    },
+    "k1.18_split1": {
+      "e_092_vkm": 5.4,
+      "min_v_min_pu": 0.928031,
+      "total_min_lt_0.92": 0,
+      "total_min_lt_0.90": 0,
+      "total_non_converged": 0,
+      "actual_v092_alerts_ge35_storms": {
+        "solhelm_mond95": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 19,
+          "duty_pct": 6.06
+        },
+        "naive_e_05x": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 12,
+          "duty_pct": 3.39
+        },
+        "naive_q50_05x": {
+          "miss_ep": 0,
+          "tot_ep": 0,
+          "miss_min": 0,
+          "tot_min": 0,
+          "fa_ep": 11,
+          "duty_pct": 3.78
+        }
+      },
+      "per_storm": {
+        "DST0429": {
+          "n_pts_ge35": 22,
+          "v_min_pu": 0.928031,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0,
+          "lt92_timestamps": []
+        },
+        "DST0423": {
+          "n_pts_ge35": 2,
+          "v_min_pu": 0.946328,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0,
+          "lt92_timestamps": []
+        }
+      }
+    },
+    "k1.18_split0": {
+      "e_092_vkm": 4.3,
+      "min_v_min_pu": 0.914092,
+      "total_min_lt_0.92": 2,
+      "total_min_lt_0.90": 0,
+      "total_non_converged": 0,
+      "actual_v092_alerts_ge35_storms": {
+        "solhelm_mond95": {
+          "miss_ep": 0,
+          "tot_ep": 1,
+          "miss_min": 0,
+          "tot_min": 29,
+          "fa_ep": 18,
+          "duty_pct": 12.87
+        },
+        "naive_e_05x": {
+          "miss_ep": 0,
+          "tot_ep": 1,
+          "miss_min": 27,
+          "tot_min": 29,
+          "fa_ep": 18,
+          "duty_pct": 5.41
+        },
+        "naive_q50_05x": {
+          "miss_ep": 0,
+          "tot_ep": 1,
+          "miss_min": 2,
+          "tot_min": 29,
+          "fa_ep": 18,
+          "duty_pct": 9.81
+        }
+      },
+      "per_storm": {
+        "DST0429": {
+          "n_pts_ge35": 22,
+          "v_min_pu": 0.914092,
+          "min_lt_0.92": 2,
+          "min_lt_0.90": 0,
+          "non_converged": 0,
+          "lt92_timestamps": [
+            [
+              "2024-05-11T02:05:00Z",
+              7.271,
+              0.919696
+            ],
+            [
+              "2024-05-11T02:06:00Z",
+              7.776,
+              0.914092
+            ]
+          ]
+        },
+        "DST0423": {
+          "n_pts_ge35": 2,
+          "v_min_pu": 0.940601,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0,
+          "lt92_timestamps": []
+        }
+      }
+    }
+  }
+}

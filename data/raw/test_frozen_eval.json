@@ -1,0 +1,3291 @@
+{
+  "protocol_version": "v1.1.4",
+  "generated_at_utc": "2026-12-23T13:42:38Z",
+  "first_test_download_utc": "2026-12-23T13:12:15Z",
+  "n_test_events_total": 28,
+  "n_test_pass": 14,
+  "n_test_fail": 14,
+  "h30": {
+    "horizon_min": 30,
+    "n_valid_rows": 23462,
+    "n_storms": 14,
+    "n_per_regime": {
+      "R0_Quiet": 17559,
+      "R1_Elevated": 4593,
+      "R2_Storm": 1310
+    },
+    "n_tail_ge_2086": 558,
+    "n_tail_storms": 2,
+    "coverage": {
+      "raw_q90": {
+        "marginal_pct": 87.64,
+        "tail_ge_2086_pct": 27.6,
+        "n_inf": 0,
+        "R0_Quiet_pct": 88.92,
+        "R1_Elevated_pct": 87.89,
+        "R2_Storm_pct": 69.62
+      },
+      "raw_q95": {
+        "marginal_pct": 92.0,
+        "tail_ge_2086_pct": 38.71,
+        "n_inf": 0,
+        "R0_Quiet_pct": 93.14,
+        "R1_Elevated_pct": 91.9,
+        "R2_Storm_pct": 77.1
+      },
+      "marginal_logcqr_q95": {
+        "marginal_pct": 94.99,
+        "tail_ge_2086_pct": 42.47,
+        "n_inf": 0,
+        "R0_Quiet_pct": 96.74,
+        "R1_Elevated_pct": 92.9,
+        "R2_Storm_pct": 78.78
+      },
+      "mondrian_logcqr_q90": {
+        "marginal_pct": 91.13,
+        "tail_ge_2086_pct": 60.39,
+        "n_inf": 0,
+        "R0_Quiet_pct": 91.82,
+        "R1_Elevated_pct": 89.79,
+        "R2_Storm_pct": 86.64
+      },
+      "mondrian_logcqr_q95_PRIMARY": {
+        "marginal_pct": 95.27,
+        "tail_ge_2086_pct": 78.32,
+        "n_inf": 0,
+        "R0_Quiet_pct": 95.85,
+        "R1_Elevated_pct": 93.32,
+        "R2_Storm_pct": 94.27
+      },
+      "mondrian_aci_q95_g002": {
+        "marginal_pct": 90.71,
+        "tail_ge_2086_pct": 72.94,
+        "n_inf": 0,
+        "R0_Quiet_pct": 91.06,
+        "R1_Elevated_pct": 89.09,
+        "R2_Storm_pct": 91.6
+      }
+    },
+    "aci_diagnostics": {
+      "alpha_min_obs": 0.005,
+      "alpha_max_obs": 0.3,
+      "n_updates": 23219,
+      "n_inf_steps": 0
+    },
+    "scoreboard": {
+      "2.086": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 14,
+          "tot_cross_ep": 14,
+          "miss_min": 558,
+          "tot_cross_min": 558,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 14,
+          "miss_min": 329,
+          "tot_cross_min": 558,
+          "fa_ep": 0,
+          "tot_alert_ep": 21,
+          "duty_pct": 1.37
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 14,
+          "miss_min": 148,
+          "tot_cross_min": 558,
+          "fa_ep": 19,
+          "tot_alert_ep": 46,
+          "duty_pct": 3.3
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 14,
+          "miss_min": 78,
+          "tot_cross_min": 558,
+          "fa_ep": 91,
+          "tot_alert_ep": 118,
+          "duty_pct": 8.74
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 4,
+          "tot_cross_ep": 14,
+          "miss_min": 179,
+          "tot_cross_min": 558,
+          "fa_ep": 7,
+          "tot_alert_ep": 23,
+          "duty_pct": 2.58
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 14,
+          "miss_min": 48,
+          "tot_cross_min": 558,
+          "fa_ep": 19,
+          "tot_alert_ep": 24,
+          "duty_pct": 6.02
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 14,
+          "miss_min": 43,
+          "tot_cross_min": 558,
+          "fa_ep": 45,
+          "tot_alert_ep": 48,
+          "duty_pct": 9.31
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 14,
+          "miss_min": 63,
+          "tot_cross_min": 558,
+          "fa_ep": 7,
+          "tot_alert_ep": 17,
+          "duty_pct": 3.93
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 14,
+          "miss_min": 53,
+          "tot_cross_min": 558,
+          "fa_ep": 13,
+          "tot_alert_ep": 18,
+          "duty_pct": 4.56
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 14,
+          "miss_min": 52,
+          "tot_cross_min": 558,
+          "fa_ep": 14,
+          "tot_alert_ep": 20,
+          "duty_pct": 4.77
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 14,
+          "miss_min": 47,
+          "tot_cross_min": 558,
+          "fa_ep": 18,
+          "tot_alert_ep": 21,
+          "duty_pct": 5.71
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 14,
+          "miss_min": 46,
+          "tot_cross_min": 558,
+          "fa_ep": 15,
+          "tot_alert_ep": 18,
+          "duty_pct": 6.18
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 0,
+          "tot_cross_ep": 14,
+          "miss_min": 49,
+          "tot_cross_min": 558,
+          "fa_ep": 21,
+          "tot_alert_ep": 25,
+          "duty_pct": 6.38
+        }
+      ],
+      "3.848": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 5,
+          "tot_cross_ep": 5,
+          "miss_min": 170,
+          "tot_cross_min": 170,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 115,
+          "tot_cross_min": 170,
+          "fa_ep": 1,
+          "tot_alert_ep": 6,
+          "duty_pct": 0.38
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 61,
+          "tot_cross_min": 170,
+          "fa_ep": 14,
+          "tot_alert_ep": 22,
+          "duty_pct": 1.45
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 15,
+          "tot_cross_min": 170,
+          "fa_ep": 41,
+          "tot_alert_ep": 51,
+          "duty_pct": 3.69
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 5,
+          "tot_cross_ep": 5,
+          "miss_min": 170,
+          "tot_cross_min": 170,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 5,
+          "tot_cross_min": 170,
+          "fa_ep": 19,
+          "tot_alert_ep": 24,
+          "duty_pct": 3.06
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 0,
+          "tot_cross_min": 170,
+          "fa_ep": 18,
+          "tot_alert_ep": 20,
+          "duty_pct": 4.71
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 4,
+          "tot_cross_ep": 5,
+          "miss_min": 155,
+          "tot_cross_min": 170,
+          "fa_ep": 3,
+          "tot_alert_ep": 4,
+          "duty_pct": 0.26
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 84,
+          "tot_cross_min": 170,
+          "fa_ep": 9,
+          "tot_alert_ep": 15,
+          "duty_pct": 1.04
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 58,
+          "tot_cross_min": 170,
+          "fa_ep": 11,
+          "tot_alert_ep": 19,
+          "duty_pct": 1.39
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 10,
+          "tot_cross_min": 170,
+          "fa_ep": 20,
+          "tot_alert_ep": 27,
+          "duty_pct": 2.6
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 1,
+          "tot_cross_min": 170,
+          "fa_ep": 13,
+          "tot_alert_ep": 17,
+          "duty_pct": 3.72
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 3,
+          "tot_cross_min": 170,
+          "fa_ep": 17,
+          "tot_alert_ep": 21,
+          "duty_pct": 3.14
+        }
+      ],
+      "4.300": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 5,
+          "tot_cross_ep": 5,
+          "miss_min": 131,
+          "tot_cross_min": 131,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 1,
+          "tot_cross_ep": 5,
+          "miss_min": 103,
+          "tot_cross_min": 131,
+          "fa_ep": 2,
+          "tot_alert_ep": 5,
+          "duty_pct": 0.32
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 57,
+          "tot_cross_min": 131,
+          "fa_ep": 13,
+          "tot_alert_ep": 19,
+          "duty_pct": 1.24
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 7,
+          "tot_cross_min": 131,
+          "fa_ep": 38,
+          "tot_alert_ep": 46,
+          "duty_pct": 3.3
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 5,
+          "tot_cross_ep": 5,
+          "miss_min": 131,
+          "tot_cross_min": 131,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 22,
+          "tot_cross_min": 131,
+          "fa_ep": 15,
+          "tot_alert_ep": 22,
+          "duty_pct": 2.32
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 0,
+          "tot_cross_min": 131,
+          "fa_ep": 15,
+          "tot_alert_ep": 18,
+          "duty_pct": 4.16
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 5,
+          "tot_cross_ep": 5,
+          "miss_min": 131,
+          "tot_cross_min": 131,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 4,
+          "tot_cross_ep": 5,
+          "miss_min": 126,
+          "tot_cross_min": 131,
+          "fa_ep": 3,
+          "tot_alert_ep": 4,
+          "duty_pct": 0.26
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 4,
+          "tot_cross_ep": 5,
+          "miss_min": 116,
+          "tot_cross_min": 131,
+          "fa_ep": 3,
+          "tot_alert_ep": 4,
+          "duty_pct": 0.28
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 41,
+          "tot_cross_min": 131,
+          "fa_ep": 14,
+          "tot_alert_ep": 21,
+          "duty_pct": 1.64
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 7,
+          "tot_cross_min": 131,
+          "fa_ep": 14,
+          "tot_alert_ep": 19,
+          "duty_pct": 2.96
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 0,
+          "tot_cross_ep": 5,
+          "miss_min": 6,
+          "tot_cross_min": 131,
+          "fa_ep": 17,
+          "tot_alert_ep": 22,
+          "duty_pct": 2.59
+        }
+      ],
+      "5.400": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 28,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 28,
+          "tot_cross_min": 29,
+          "fa_ep": 11,
+          "tot_alert_ep": 12,
+          "duty_pct": 0.78
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 2,
+          "tot_cross_min": 29,
+          "fa_ep": 35,
+          "tot_alert_ep": 37,
+          "duty_pct": 2.6
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 15,
+          "tot_cross_min": 29,
+          "fa_ep": 9,
+          "tot_alert_ep": 11,
+          "duty_pct": 0.87
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 2,
+          "tot_cross_min": 29,
+          "fa_ep": 20,
+          "tot_alert_ep": 22,
+          "duty_pct": 3.11
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 1,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 3,
+          "tot_cross_min": 29,
+          "fa_ep": 17,
+          "tot_alert_ep": 19,
+          "duty_pct": 1.39
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 10,
+          "tot_alert_ep": 10,
+          "duty_pct": 1.07
+        }
+      ],
+      "6.258": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 28,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 28,
+          "tot_cross_min": 29,
+          "fa_ep": 8,
+          "tot_alert_ep": 9,
+          "duty_pct": 0.58
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 15,
+          "tot_cross_min": 29,
+          "fa_ep": 31,
+          "tot_alert_ep": 33,
+          "duty_pct": 2.26
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 27,
+          "tot_cross_min": 29,
+          "fa_ep": 3,
+          "tot_alert_ep": 4,
+          "duty_pct": 0.26
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 4,
+          "tot_cross_min": 29,
+          "fa_ep": 20,
+          "tot_alert_ep": 22,
+          "duty_pct": 2.3
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 3,
+          "tot_alert_ep": 3,
+          "duty_pct": 0.19
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 8,
+          "tot_alert_ep": 8,
+          "duty_pct": 0.69
+        }
+      ],
+      "6.900": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 28,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 28,
+          "tot_cross_min": 29,
+          "fa_ep": 8,
+          "tot_alert_ep": 9,
+          "duty_pct": 0.58
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 15,
+          "tot_cross_min": 29,
+          "fa_ep": 24,
+          "tot_alert_ep": 26,
+          "duty_pct": 1.77
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 28,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 6,
+          "tot_cross_min": 29,
+          "fa_ep": 17,
+          "tot_alert_ep": 19,
+          "duty_pct": 1.72
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 29,
+          "tot_cross_min": 29,
+          "fa_ep": 5,
+          "tot_alert_ep": 5,
+          "duty_pct": 0.46
+        }
+      ],
+      "8.800": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 4,
+          "tot_alert_ep": 4,
+          "duty_pct": 0.26
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 19,
+          "tot_alert_ep": 19,
+          "duty_pct": 1.24
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 5,
+          "tot_alert_ep": 5,
+          "duty_pct": 0.32
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 4,
+          "tot_alert_ep": 4,
+          "duty_pct": 0.27
+        }
+      ],
+      "9.600": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 4,
+          "tot_alert_ep": 4,
+          "duty_pct": 0.26
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 16,
+          "tot_alert_ep": 16,
+          "duty_pct": 1.04
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 1,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 2,
+          "tot_alert_ep": 2,
+          "duty_pct": 0.13
+        }
+      ],
+      "11.100": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 1,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 12,
+          "tot_alert_ep": 12,
+          "duty_pct": 0.78
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        }
+      ],
+      "15.500": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 1,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 6,
+          "tot_alert_ep": 6,
+          "duty_pct": 0.38
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        }
+      ]
+    }
+  },
+  "h60": {
+    "horizon_min": 60,
+    "n_valid_rows": 23288,
+    "n_storms": 14,
+    "n_per_regime": {
+      "R0_Quiet": 16046,
+      "R1_Elevated": 5667,
+      "R2_Storm": 1575
+    },
+    "n_tail_ge_2086": 801,
+    "n_tail_storms": 2,
+    "coverage": {
+      "raw_q90": {
+        "marginal_pct": 86.48,
+        "tail_ge_2086_pct": 32.21,
+        "n_inf": 0,
+        "R0_Quiet_pct": 88.4,
+        "R1_Elevated_pct": 86.2,
+        "R2_Storm_pct": 67.94
+      },
+      "raw_q95": {
+        "marginal_pct": 91.92,
+        "tail_ge_2086_pct": 38.7,
+        "n_inf": 0,
+        "R0_Quiet_pct": 93.81,
+        "R1_Elevated_pct": 91.53,
+        "R2_Storm_pct": 74.03
+      },
+      "marginal_logcqr_q95": {
+        "marginal_pct": 94.49,
+        "tail_ge_2086_pct": 43.45,
+        "n_inf": 0,
+        "R0_Quiet_pct": 96.84,
+        "R1_Elevated_pct": 92.69,
+        "R2_Storm_pct": 77.02
+      },
+      "mondrian_logcqr_q90": {
+        "marginal_pct": 90.95,
+        "tail_ge_2086_pct": 60.8,
+        "n_inf": 0,
+        "R0_Quiet_pct": 92.43,
+        "R1_Elevated_pct": 88.11,
+        "R2_Storm_pct": 86.03
+      },
+      "mondrian_logcqr_q95_PRIMARY": {
+        "marginal_pct": 95.28,
+        "tail_ge_2086_pct": 78.9,
+        "n_inf": 0,
+        "R0_Quiet_pct": 96.23,
+        "R1_Elevated_pct": 92.47,
+        "R2_Storm_pct": 95.75
+      },
+      "mondrian_aci_q95_g002": {
+        "marginal_pct": 88.95,
+        "tail_ge_2086_pct": 67.67,
+        "n_inf": 0,
+        "R0_Quiet_pct": 90.06,
+        "R1_Elevated_pct": 85.87,
+        "R2_Storm_pct": 88.76
+      }
+    },
+    "aci_diagnostics": {
+      "alpha_min_obs": 0.005,
+      "alpha_max_obs": 0.3,
+      "n_updates": 22769,
+      "n_inf_steps": 0
+    },
+    "scoreboard": {
+      "2.086": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 8,
+          "tot_cross_ep": 8,
+          "miss_min": 801,
+          "tot_cross_min": 801,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 1,
+          "tot_cross_ep": 8,
+          "miss_min": 523,
+          "tot_cross_min": 801,
+          "fa_ep": 0,
+          "tot_alert_ep": 21,
+          "duty_pct": 1.38
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 1,
+          "tot_cross_ep": 8,
+          "miss_min": 320,
+          "tot_cross_min": 801,
+          "fa_ep": 17,
+          "tot_alert_ep": 46,
+          "duty_pct": 3.32
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 8,
+          "miss_min": 172,
+          "tot_cross_min": 801,
+          "fa_ep": 83,
+          "tot_alert_ep": 118,
+          "duty_pct": 8.8
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 3,
+          "tot_cross_ep": 8,
+          "miss_min": 173,
+          "tot_cross_min": 801,
+          "fa_ep": 3,
+          "tot_alert_ep": 5,
+          "duty_pct": 3.65
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 8,
+          "miss_min": 100,
+          "tot_cross_min": 801,
+          "fa_ep": 22,
+          "tot_alert_ep": 26,
+          "duty_pct": 7.16
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 8,
+          "miss_min": 80,
+          "tot_cross_min": 801,
+          "fa_ep": 51,
+          "tot_alert_ep": 55,
+          "duty_pct": 11.89
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 2,
+          "tot_cross_ep": 8,
+          "miss_min": 139,
+          "tot_cross_min": 801,
+          "fa_ep": 9,
+          "tot_alert_ep": 12,
+          "duty_pct": 4.4
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 8,
+          "miss_min": 111,
+          "tot_cross_min": 801,
+          "fa_ep": 11,
+          "tot_alert_ep": 16,
+          "duty_pct": 5.29
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 8,
+          "miss_min": 106,
+          "tot_cross_min": 801,
+          "fa_ep": 12,
+          "tot_alert_ep": 17,
+          "duty_pct": 5.59
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 8,
+          "miss_min": 104,
+          "tot_cross_min": 801,
+          "fa_ep": 12,
+          "tot_alert_ep": 16,
+          "duty_pct": 6.18
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 8,
+          "miss_min": 98,
+          "tot_cross_min": 801,
+          "fa_ep": 17,
+          "tot_alert_ep": 21,
+          "duty_pct": 7.31
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 1,
+          "tot_cross_ep": 8,
+          "miss_min": 108,
+          "tot_cross_min": 801,
+          "fa_ep": 21,
+          "tot_alert_ep": 24,
+          "duty_pct": 7.32
+        }
+      ],
+      "3.848": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 4,
+          "tot_cross_ep": 4,
+          "miss_min": 260,
+          "tot_cross_min": 260,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 201,
+          "tot_cross_min": 260,
+          "fa_ep": 1,
+          "tot_alert_ep": 6,
+          "duty_pct": 0.39
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 116,
+          "tot_cross_min": 260,
+          "fa_ep": 12,
+          "tot_alert_ep": 22,
+          "duty_pct": 1.46
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 34,
+          "tot_cross_min": 260,
+          "fa_ep": 37,
+          "tot_alert_ep": 51,
+          "duty_pct": 3.72
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 3,
+          "tot_cross_ep": 4,
+          "miss_min": 192,
+          "tot_cross_min": 260,
+          "fa_ep": 2,
+          "tot_alert_ep": 6,
+          "duty_pct": 0.47
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 3,
+          "tot_cross_min": 260,
+          "fa_ep": 5,
+          "tot_alert_ep": 6,
+          "duty_pct": 3.88
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 4,
+          "miss_min": 0,
+          "tot_cross_min": 260,
+          "fa_ep": 14,
+          "tot_alert_ep": 16,
+          "duty_pct": 5.43
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 3,
+          "tot_cross_ep": 4,
+          "miss_min": 147,
+          "tot_cross_min": 260,
+          "fa_ep": 8,
+          "tot_alert_ep": 12,
+          "duty_pct": 1.16
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 2,
+          "tot_cross_ep": 4,
+          "miss_min": 127,
+          "tot_cross_min": 260,
+          "fa_ep": 10,
+          "tot_alert_ep": 13,
+          "duty_pct": 1.73
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 2,
+          "tot_cross_ep": 4,
+          "miss_min": 101,
+          "tot_cross_min": 260,
+          "fa_ep": 10,
+          "tot_alert_ep": 14,
+          "duty_pct": 2.04
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 14,
+          "tot_cross_min": 260,
+          "fa_ep": 6,
+          "tot_alert_ep": 10,
+          "duty_pct": 3.09
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 3,
+          "tot_cross_min": 260,
+          "fa_ep": 7,
+          "tot_alert_ep": 9,
+          "duty_pct": 3.9
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 36,
+          "tot_cross_min": 260,
+          "fa_ep": 11,
+          "tot_alert_ep": 14,
+          "duty_pct": 4.0
+        }
+      ],
+      "4.300": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 4,
+          "tot_cross_ep": 4,
+          "miss_min": 227,
+          "tot_cross_min": 227,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 2,
+          "tot_cross_ep": 4,
+          "miss_min": 190,
+          "tot_cross_min": 227,
+          "fa_ep": 2,
+          "tot_alert_ep": 5,
+          "duty_pct": 0.32
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 128,
+          "tot_cross_min": 227,
+          "fa_ep": 12,
+          "tot_alert_ep": 19,
+          "duty_pct": 1.25
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 47,
+          "tot_cross_min": 227,
+          "fa_ep": 35,
+          "tot_alert_ep": 46,
+          "duty_pct": 3.33
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 4,
+          "tot_cross_ep": 4,
+          "miss_min": 227,
+          "tot_cross_min": 227,
+          "fa_ep": 1,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 3,
+          "tot_cross_min": 227,
+          "fa_ep": 2,
+          "tot_alert_ep": 4,
+          "duty_pct": 3.53
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 3,
+          "tot_cross_min": 227,
+          "fa_ep": 12,
+          "tot_alert_ep": 13,
+          "duty_pct": 4.72
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 3,
+          "tot_cross_ep": 4,
+          "miss_min": 162,
+          "tot_cross_min": 227,
+          "fa_ep": 2,
+          "tot_alert_ep": 5,
+          "duty_pct": 0.43
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 3,
+          "tot_cross_ep": 4,
+          "miss_min": 152,
+          "tot_cross_min": 227,
+          "fa_ep": 7,
+          "tot_alert_ep": 8,
+          "duty_pct": 0.94
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 3,
+          "tot_cross_ep": 4,
+          "miss_min": 119,
+          "tot_cross_min": 227,
+          "fa_ep": 10,
+          "tot_alert_ep": 13,
+          "duty_pct": 1.44
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 2,
+          "tot_cross_ep": 4,
+          "miss_min": 72,
+          "tot_cross_min": 227,
+          "fa_ep": 7,
+          "tot_alert_ep": 12,
+          "duty_pct": 2.27
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 3,
+          "tot_cross_min": 227,
+          "fa_ep": 5,
+          "tot_alert_ep": 7,
+          "duty_pct": 3.22
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 1,
+          "tot_cross_ep": 4,
+          "miss_min": 40,
+          "tot_cross_min": 227,
+          "fa_ep": 13,
+          "tot_alert_ep": 18,
+          "duty_pct": 3.58
+        }
+      ],
+      "5.400": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 55,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 55,
+          "tot_cross_min": 56,
+          "fa_ep": 11,
+          "tot_alert_ep": 12,
+          "duty_pct": 0.79
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 26,
+          "tot_cross_min": 56,
+          "fa_ep": 35,
+          "tot_alert_ep": 37,
+          "duty_pct": 2.62
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 1,
+          "tot_cross_min": 56,
+          "fa_ep": 15,
+          "tot_alert_ep": 17,
+          "duty_pct": 2.68
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 0,
+          "tot_cross_min": 56,
+          "fa_ep": 5,
+          "tot_alert_ep": 6,
+          "duty_pct": 3.9
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 1,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 1,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 45,
+          "tot_cross_min": 56,
+          "fa_ep": 2,
+          "tot_alert_ep": 4,
+          "duty_pct": 0.61
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 8,
+          "tot_cross_min": 56,
+          "fa_ep": 11,
+          "tot_alert_ep": 13,
+          "duty_pct": 1.74
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 55,
+          "tot_cross_min": 56,
+          "fa_ep": 10,
+          "tot_alert_ep": 11,
+          "duty_pct": 1.92
+        }
+      ],
+      "6.258": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 55,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 55,
+          "tot_cross_min": 56,
+          "fa_ep": 8,
+          "tot_alert_ep": 9,
+          "duty_pct": 0.58
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 39,
+          "tot_cross_min": 56,
+          "fa_ep": 31,
+          "tot_alert_ep": 33,
+          "duty_pct": 2.28
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 24,
+          "tot_cross_min": 56,
+          "fa_ep": 13,
+          "tot_alert_ep": 14,
+          "duty_pct": 1.62
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 0,
+          "tot_cross_min": 56,
+          "fa_ep": 3,
+          "tot_alert_ep": 4,
+          "duty_pct": 3.48
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 1,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 48,
+          "tot_cross_min": 56,
+          "fa_ep": 5,
+          "tot_alert_ep": 6,
+          "duty_pct": 0.64
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 10,
+          "tot_alert_ep": 10,
+          "duty_pct": 1.34
+        }
+      ],
+      "6.900": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 55,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 55,
+          "tot_cross_min": 56,
+          "fa_ep": 8,
+          "tot_alert_ep": 9,
+          "duty_pct": 0.58
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 39,
+          "tot_cross_min": 56,
+          "fa_ep": 24,
+          "tot_alert_ep": 26,
+          "duty_pct": 1.78
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 31,
+          "tot_cross_min": 56,
+          "fa_ep": 7,
+          "tot_alert_ep": 9,
+          "duty_pct": 0.95
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 1,
+          "miss_min": 0,
+          "tot_cross_min": 56,
+          "fa_ep": 9,
+          "tot_alert_ep": 10,
+          "duty_pct": 3.16
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 1,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 2,
+          "tot_alert_ep": 2,
+          "duty_pct": 0.13
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 1,
+          "tot_cross_ep": 1,
+          "miss_min": 56,
+          "tot_cross_min": 56,
+          "fa_ep": 10,
+          "tot_alert_ep": 10,
+          "duty_pct": 1.14
+        }
+      ],
+      "8.800": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 4,
+          "tot_alert_ep": 4,
+          "duty_pct": 0.26
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 19,
+          "tot_alert_ep": 19,
+          "duty_pct": 1.25
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 1,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 15,
+          "tot_alert_ep": 15,
+          "duty_pct": 1.71
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 4,
+          "tot_alert_ep": 4,
+          "duty_pct": 0.48
+        }
+      ],
+      "9.600": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 4,
+          "tot_alert_ep": 4,
+          "duty_pct": 0.26
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 16,
+          "tot_alert_ep": 16,
+          "duty_pct": 1.05
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 10,
+          "tot_alert_ep": 10,
+          "duty_pct": 1.04
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 2,
+          "tot_alert_ep": 2,
+          "duty_pct": 0.33
+        }
+      ],
+      "11.100": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 1,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 12,
+          "tot_alert_ep": 12,
+          "duty_pct": 0.78
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 7,
+          "tot_alert_ep": 7,
+          "duty_pct": 0.48
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 2,
+          "tot_alert_ep": 2,
+          "duty_pct": 0.13
+        }
+      ],
+      "15.500": [
+        {
+          "policy": "Do Nothing",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive |E| >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 1,
+          "tot_alert_ep": 1,
+          "duty_pct": 0.06
+        },
+        {
+          "policy": "Naive |E| >= 0.25x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 6,
+          "tot_alert_ep": 6,
+          "duty_pct": 0.39
+        },
+        {
+          "policy": "Naive q50 >= 1.0x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.5x*",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Naive q50 >= 0.35x",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Raw LGB q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Marginal LogCQR q95",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q90",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian LogCQR q95 (PRIM)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        },
+        {
+          "policy": "Mondrian+ACI q95 (g=0.02)",
+          "miss_ep": 0,
+          "tot_cross_ep": 0,
+          "miss_min": 0,
+          "tot_cross_min": 0,
+          "fa_ep": 0,
+          "tot_alert_ep": 0,
+          "duty_pct": 0.0
+        }
+      ]
+    }
+  },
+  "pandapower_counterfactuals": {
+    "e_092_map": {
+      "k0.66_split1": 9.6,
+      "k0.66_split0": 7.6,
+      "k0.92_split1": 6.9,
+      "k0.92_split0": 5.4,
+      "k1.18_split1": 5.4,
+      "k1.18_split0": 4.3
+    },
+    "combos": {
+      "k0.66_split1": {
+        "k_ref": 0.66,
+        "split": true,
+        "e_092_vkm": 9.6,
+        "n_pts_ge35": 24,
+        "min_v_min_pu": 0.948387,
+        "total_min_lt_0.92": 0,
+        "total_min_lt_0.90": 0,
+        "total_non_converged": 0,
+        "actual_v092_alerts": {
+          "solhelm_mond95": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 0,
+            "duty_pct": 0.0
+          },
+          "naive_e_05x": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 4,
+            "duty_pct": 1.11
+          },
+          "naive_q50_05x": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 0,
+            "duty_pct": 0.0
+          }
+        },
+        "per_storm": {
+          "DST0429": {
+            "n_pts_ge35": 22,
+            "v_min_pu": 0.948387,
+            "min_lt_0.92": 0,
+            "min_lt_0.90": 0,
+            "non_converged": 0
+          },
+          "DST0423": {
+            "n_pts_ge35": 2,
+            "v_min_pu": 0.948689,
+            "min_lt_0.92": 0,
+            "min_lt_0.90": 0,
+            "non_converged": 0
+          }
+        }
+      },
+      "k0.66_split0": {
+        "k_ref": 0.66,
+        "split": false,
+        "e_092_vkm": 7.6,
+        "n_pts_ge35": 24,
+        "min_v_min_pu": 0.945906,
+        "total_min_lt_0.92": 0,
+        "total_min_lt_0.90": 0,
+        "total_non_converged": 0,
+        "actual_v092_alerts": {
+          "solhelm_mond95": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 0,
+            "duty_pct": 0.0
+          },
+          "naive_e_05x": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 6,
+            "duty_pct": 1.67
+          },
+          "naive_q50_05x": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 0,
+            "duty_pct": 0.0
+          }
+        },
+        "per_storm": {
+          "DST0429": {
+            "n_pts_ge35": 22,
+            "v_min_pu": 0.945906,
+            "min_lt_0.92": 0,
+            "min_lt_0.90": 0,
+            "non_converged": 0
+          },
+          "DST0423": {
+            "n_pts_ge35": 2,
+            "v_min_pu": 0.945986,
+            "min_lt_0.92": 0,
+            "min_lt_0.90": 0,
+            "non_converged": 0
+          }
+        }
+      },
+      "k0.92_split1": {
+        "k_ref": 0.92,
+        "split": true,
+        "e_092_vkm": 6.9,
+        "n_pts_ge35": 24,
+        "min_v_min_pu": 0.947089,
+        "total_min_lt_0.92": 0,
+        "total_min_lt_0.90": 0,
+        "total_non_converged": 0,
+        "actual_v092_alerts": {
+          "solhelm_mond95": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 0,
+            "duty_pct": 0.0
+          },
+          "naive_e_05x": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 9,
+            "duty_pct": 2.5
+          },
+          "naive_q50_05x": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 1,
+            "duty_pct": 0.28
+          }
+        },
+        "per_storm": {
+          "DST0429": {
+            "n_pts_ge35": 22,
+            "v_min_pu": 0.947089,
+            "min_lt_0.92": 0,
+            "min_lt_0.90": 0,
+            "non_converged": 0
+          },
+          "DST0423": {
+            "n_pts_ge35": 2,
+            "v_min_pu": 0.94751,
+            "min_lt_0.92": 0,
+            "min_lt_0.90": 0,
+            "non_converged": 0
+          }
+        }
+      },
+      "k0.92_split0": {
+        "k_ref": 0.92,
+        "split": false,
+        "e_092_vkm": 5.4,
+        "n_pts_ge35": 24,
+        "min_v_min_pu": 0.943623,
+        "total_min_lt_0.92": 0,
+        "total_min_lt_0.90": 0,
+        "total_non_converged": 0,
+        "actual_v092_alerts": {
+          "solhelm_mond95": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 19,
+            "duty_pct": 6.06
+          },
+          "naive_e_05x": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 12,
+            "duty_pct": 3.39
+          },
+          "naive_q50_05x": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 11,
+            "duty_pct": 3.78
+          }
+        },
+        "per_storm": {
+          "DST0429": {
+            "n_pts_ge35": 22,
+            "v_min_pu": 0.943623,
+            "min_lt_0.92": 0,
+            "min_lt_0.90": 0,
+            "non_converged": 0
+          },
+          "DST0423": {
+            "n_pts_ge35": 2,
+            "v_min_pu": 0.943734,
+            "min_lt_0.92": 0,
+            "min_lt_0.90": 0,
+            "non_converged": 0
+          }
+        }
+      },
+      "k1.18_split1": {
+        "k_ref": 1.18,
+        "split": true,
+        "e_092_vkm": 5.4,
+        "n_pts_ge35": 24,
+        "min_v_min_pu": 0.945789,
+        "total_min_lt_0.92": 0,
+        "total_min_lt_0.90": 0,
+        "total_non_converged": 0,
+        "actual_v092_alerts": {
+          "solhelm_mond95": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 19,
+            "duty_pct": 6.06
+          },
+          "naive_e_05x": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 12,
+            "duty_pct": 3.39
+          },
+          "naive_q50_05x": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 11,
+            "duty_pct": 3.78
+          }
+        },
+        "per_storm": {
+          "DST0429": {
+            "n_pts_ge35": 22,
+            "v_min_pu": 0.945789,
+            "min_lt_0.92": 0,
+            "min_lt_0.90": 0,
+            "non_converged": 0
+          },
+          "DST0423": {
+            "n_pts_ge35": 2,
+            "v_min_pu": 0.946328,
+            "min_lt_0.92": 0,
+            "min_lt_0.90": 0,
+            "non_converged": 0
+          }
+        }
+      },
+      "k1.18_split0": {
+        "k_ref": 1.18,
+        "split": false,
+        "e_092_vkm": 4.3,
+        "n_pts_ge35": 24,
+        "min_v_min_pu": 0.940601,
+        "total_min_lt_0.92": 0,
+        "total_min_lt_0.90": 0,
+        "total_non_converged": 0,
+        "actual_v092_alerts": {
+          "solhelm_mond95": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 19,
+            "duty_pct": 12.87
+          },
+          "naive_e_05x": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 19,
+            "duty_pct": 5.41
+          },
+          "naive_q50_05x": {
+            "miss_ep": 0,
+            "tot_ep": 0,
+            "fa_ep": 21,
+            "duty_pct": 9.81
+          }
+        },
+        "per_storm": {
+          "DST0429": {
+            "n_pts_ge35": 22,
+            "v_min_pu": 0.941334,
+            "min_lt_0.92": 0,
+            "min_lt_0.90": 0,
+            "non_converged": 0
+          },
+          "DST0423": {
+            "n_pts_ge35": 2,
+            "v_min_pu": 0.940601,
+            "min_lt_0.92": 0,
+            "min_lt_0.90": 0,
+            "non_converged": 0
+          }
+        }
+      }
+    },
+    "demo_curves_top3": {
+      "DST0429": {
+        "k0.92_split1": {
+          "file": "data/raw/test_replays/DST0429_demo_k092_split1.csv",
+          "sha256": "c25e03826e86741c2b530ab9ae2f56611bd2b529afbea495c5fbf99a5115ad55",
+          "v_min_pu": 0.951608,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0
+        }
+      },
+      "DST0423": {
+        "k0.92_split1": {
+          "file": "data/raw/test_replays/DST0423_demo_k092_split1.csv",
+          "sha256": "e01950998969439d74073afcea2ab6d8277509687b19f32edecf3f878590b4b8",
+          "v_min_pu": 0.951578,
+          "min_lt_0.92": 0,
+          "min_lt_0.90": 0,
+          "non_converged": 0
+        }
+      }
+    }
+  },
+  "spotlight": [
+    {
+      "event_id": "DST0429",
+      "onset_utc": "2024-05-10T19:29:30Z",
+      "minimum_dst_nT": -406,
+      "peak_e_vkm": 7.776,
+      "v_min_k092_splitT": 0.947089,
+      "v_min_k092_splitF": 0.943623,
+      "tiers": {
+        "T1_sF_3.848": {
+          "crossed_raw_E": true,
+          "solhelm_lead_min": 273.0,
+          "fa_solhelm": 9,
+          "fa_naive_e_05x": 13,
+          "fa_naive_q50_05x": 18
+        },
+        "T2_sF_5.400": {
+          "crossed_raw_E": true,
+          "solhelm_lead_min": 351.0,
+          "fa_solhelm": 17,
+          "fa_naive_e_05x": 11,
+          "fa_naive_q50_05x": 9
+        },
+        "T1_sT_6.258": {
+          "crossed_raw_E": true,
+          "solhelm_lead_min": 238.0,
+          "fa_solhelm": 3,
+          "fa_naive_e_05x": 8,
+          "fa_naive_q50_05x": 3
+        },
+        "T2_sT_6.900": {
+          "crossed_raw_E": true,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 8,
+          "fa_naive_q50_05x": 0
+        }
+      }
+    },
+    {
+      "event_id": "DST0423",
+      "onset_utc": "2023-04-23T19:29:30Z",
+      "minimum_dst_nT": -213,
+      "peak_e_vkm": 5.215,
+      "v_min_k092_splitT": 0.94751,
+      "v_min_k092_splitF": 0.943734,
+      "tiers": {
+        "T1_sF_3.848": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 1,
+          "fa_naive_q50_05x": 0
+        },
+        "T2_sF_5.400": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        },
+        "T1_sT_6.258": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        },
+        "T2_sT_6.900": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        }
+      }
+    },
+    {
+      "event_id": "DST0422",
+      "onset_utc": "2023-03-23T22:29:30Z",
+      "minimum_dst_nT": -163,
+      "peak_e_vkm": 1.823,
+      "v_min_k092_splitT": null,
+      "v_min_k092_splitF": null,
+      "tiers": {
+        "T1_sF_3.848": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        },
+        "T2_sF_5.400": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        },
+        "T1_sT_6.258": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        },
+        "T2_sT_6.900": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        }
+      }
+    },
+    {
+      "event_id": "DST0418",
+      "onset_utc": "2017-09-08T00:29:30Z",
+      "minimum_dst_nT": -148,
+      "peak_e_vkm": 1.706,
+      "v_min_k092_splitT": null,
+      "v_min_k092_splitF": null,
+      "tiers": {
+        "T1_sF_3.848": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 4,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 1
+        },
+        "T2_sF_5.400": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        },
+        "T1_sT_6.258": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        },
+        "T2_sT_6.900": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        }
+      }
+    },
+    {
+      "event_id": "DST0427",
+      "onset_utc": "2024-03-24T16:29:30Z",
+      "minimum_dst_nT": -128,
+      "peak_e_vkm": 1.702,
+      "v_min_k092_splitT": null,
+      "v_min_k092_splitF": null,
+      "tiers": {
+        "T1_sF_3.848": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        },
+        "T2_sF_5.400": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        },
+        "T1_sT_6.258": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        },
+        "T2_sT_6.900": {
+          "crossed_raw_E": false,
+          "solhelm_lead_min": null,
+          "fa_solhelm": 0,
+          "fa_naive_e_05x": 0,
+          "fa_naive_q50_05x": 0
+        }
+      }
+    }
+  ],
+  "elapsed_s": 195.8
+}

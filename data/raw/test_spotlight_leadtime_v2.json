@@ -1,0 +1,67 @@
+{
+  "protocol_version": "v1.1.5",
+  "generated_at_utc": "2026-12-23T13:51:49Z",
+  "event_id": "DST0429",
+  "lead_times": {
+    "T1_sF_3.848": {
+      "threshold_vkm": 3.848,
+      "old_lead_min": 273.0,
+      "new_v2": {
+        "crossed": true,
+        "t_cross_utc": "2024-05-10T23:02:00Z",
+        "t_ep_start_utc": "2024-05-10T19:35:00Z",
+        "t_ep_end_utc": "2024-05-10T23:36:00Z",
+        "relation": "active_at_crossing",
+        "lead_min": 207.0
+      }
+    },
+    "T2_sensLo_4.300": {
+      "threshold_vkm": 4.3,
+      "old_lead_min": 228.0,
+      "new_v2": {
+        "crossed": true,
+        "t_cross_utc": "2024-05-10T23:03:00Z",
+        "t_ep_start_utc": "2024-05-10T22:55:00Z",
+        "t_ep_end_utc": "2024-05-10T23:23:00Z",
+        "relation": "active_at_crossing",
+        "lead_min": 8.0
+      }
+    },
+    "T2_sF_5.400": {
+      "threshold_vkm": 5.4,
+      "old_lead_min": 351.0,
+      "new_v2": {
+        "crossed": true,
+        "t_cross_utc": "2024-05-11T02:05:00Z",
+        "t_ep_start_utc": "2024-05-11T01:50:00Z",
+        "t_ep_end_utc": "2024-05-11T02:08:00Z",
+        "relation": "active_at_crossing",
+        "lead_min": 15.0
+      }
+    },
+    "T1_sT_6.258": {
+      "threshold_vkm": 6.258,
+      "old_lead_min": 238.0,
+      "new_v2": {
+        "crossed": true,
+        "t_cross_utc": "2024-05-11T02:05:00Z",
+        "t_ep_start_utc": null,
+        "t_ep_end_utc": null,
+        "relation": "missed",
+        "lead_min": null
+      }
+    },
+    "T2_sT_6.900": {
+      "threshold_vkm": 6.9,
+      "old_lead_min": null,
+      "new_v2": {
+        "crossed": true,
+        "t_cross_utc": "2024-05-11T02:05:00Z",
+        "t_ep_start_utc": null,
+        "t_ep_end_utc": null,
+        "relation": "missed",
+        "lead_min": null
+      }
+    }
+  }
+}
